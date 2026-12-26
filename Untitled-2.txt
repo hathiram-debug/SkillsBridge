@@ -1,0 +1,26 @@
+dreampath-ai/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── JobSelector.jsx
+│   │   │   ├── SkillAnalysis.jsx
+│   │   │   └── CareerRoadmap.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Home.jsx
+│   │   │   ├── Login.jsx
+│   │   │   └── Dashboard.jsx
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│
+├── backend/
+│   ├── routes/
+│   ├── controllers/
+│   ├── models/
+│   ├── services/
+│   └── server.js
+│
+└── README.md
